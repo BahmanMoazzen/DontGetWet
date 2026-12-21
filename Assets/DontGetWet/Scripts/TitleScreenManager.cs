@@ -1,0 +1,46 @@
+using UnityEngine;
+using TMPro;
+
+public class TitleScreenManager : MonoBehaviour
+{
+    const string CHARACTER_INDEX_KEY = "Stat";
+    const int MAX_CHARACTER_INDEX = 2;
+    int currentCharacterIndex = 0;
+    [SerializeField] Animator characterAnimator;
+    [SerializeField] GameData gameData;
+    [SerializeField] TextMeshProUGUI playerNameText;
+    public void NextCharacter()
+    {
+        currentCharacterIndex++;
+        if (currentCharacterIndex > MAX_CHARACTER_INDEX)
+        {
+            currentCharacterIndex = 0;
+        }
+        setAnimator();
+    }
+    public void PreviousCharacter()
+    {
+        currentCharacterIndex--;
+        if (currentCharacterIndex < 0)
+        {
+            currentCharacterIndex = MAX_CHARACTER_INDEX ;
+        }
+        setAnimator();
+    }
+    private void Start()
+    {
+        setAnimator();
+    }
+    void setAnimator()
+    {
+        characterAnimator.SetInteger(CHARACTER_INDEX_KEY, currentCharacterIndex);
+        playerNameText.text = gameData.PlayerName(currentCharacterIndex);
+    }
+
+    public void StartGame()
+    {
+        gameData.CurrentCharacter = currentCharacterIndex;
+        UnityEngine.SceneManagement.SceneManager.LoadScene("MainScene");
+    }
+
+}
