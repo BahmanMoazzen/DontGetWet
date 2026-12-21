@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59b90146dcb85246b7762ec97312d30, type: 3}
+  m_Name: Bache
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterInfo
+  CharacterName: Kid
+  CharacterBio: A brave kid.
+  CharacterHealth: 3
+  CharacterSound:
+  - {fileID: 8300000, guid: 96af674a7b98d3f4ba1fa9a139583f6e, type: 3}
+  CharacterContactSounds:
+  - {fileID: 8300000, guid: a6985e6666c975d419337df8cfce9fae, type: 3}
+  CharacterPrefab: {fileID: 356933279622557934, guid: 36cb5915cb5247149b692676798d1d43, type: 3}

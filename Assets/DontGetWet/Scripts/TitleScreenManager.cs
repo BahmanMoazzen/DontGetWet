@@ -7,7 +7,7 @@ public class TitleScreenManager : MonoBehaviour
     const int MAX_CHARACTER_INDEX = 2;
     int currentCharacterIndex = 0;
     [SerializeField] Animator characterAnimator;
-    [SerializeField] GameData gameData;
+    [SerializeField] GameDataInfo gameData;
     [SerializeField] TextMeshProUGUI playerNameText;
     public void NextCharacter()
     {
@@ -29,6 +29,7 @@ public class TitleScreenManager : MonoBehaviour
     }
     private void Start()
     {
+        Instantiate(gameData.GetTitleScreenBGs, Vector3.zero, Quaternion.identity);
         setAnimator();
     }
     void setAnimator()

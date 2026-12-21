@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59b90146dcb85246b7762ec97312d30, type: 3}
+  m_Name: Kachal
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterInfo
+  CharacterName: Bald
+  CharacterBio: A strong champ.
+  CharacterHealth: 5
+  CharacterSound:
+  - {fileID: 8300000, guid: 69e023c9932fd5045a9f5d778566a71d, type: 3}
+  CharacterContactSounds:
+  - {fileID: 8300000, guid: d97bc92396bd0e546abce195250b39f6, type: 3}
+  CharacterPrefab: {fileID: 6490192572022308400, guid: 2f1e91c390a409343a623f25e658dd8a, type: 3}
