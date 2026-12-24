@@ -29,7 +29,7 @@ public class SpawnManager : MonoBehaviour
             yield return new WaitForSeconds(Random.Range(1f, 3f));
             int spawnIndex = Random.Range(0, spawnPositionIndice.Length);
             int itemIndex = Random.Range(0, spawnItems.Length);
-            GameObject spawnedItem = Instantiate(spawnItems[itemIndex].objectBody, spawnPlaces[spawnIndex].position, Quaternion.identity);
+            GameObject spawnedItem = Instantiate(spawnItems[itemIndex].objectBody, spawnPlaces[spawnPositionIndice[spawnIndex]].position, Quaternion.identity);
             spawnedItem.GetComponent<ObjectMover>().SetObjectData(spawnItems[itemIndex]);
             allObjects.Add(spawnedItem);
         }
