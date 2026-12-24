@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88e63863a3cc6ae4cb4f5c178ec49e92, type: 3}
+  m_Name: Fish
+  m_EditorClassIdentifier: Assembly-CSharp::FallingObjectsInfo
+  objectName: Fish
+  objectSprite: {fileID: 21300000, guid: 25dc3373ddd136d4b9effb78e880adef, type: 3}
+  objectBody: {fileID: 6862585330934211604, guid: 9945751796c43f145b9c19c6d81fdd5f, type: 3}
+  objectSpeed: {x: 2, y: 0}
+  objectScore: -10

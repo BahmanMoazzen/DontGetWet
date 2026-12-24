@@ -21,11 +21,19 @@ public class GameDataInfo : ScriptableObject
     /// the BGs loaded in the title screen
     /// </summary>
     [SerializeField] GameObject[] titleScreenBGs;
+
+    /// <summary>
+    /// above falling objects
+    /// </summary>
+    [SerializeField] FallingObjectsInfo[] aboveFallingObjects;
+    /// <summary>
+    /// falling objects from left
+    /// </summary>
+    [SerializeField] FallingObjectsInfo[] leftFallingObjects;
     /// <summary>
     /// selected character in the title screen.
     /// it can be saved during user experience.
     /// </summary>
-
     public int CurrentCharacter
     {
         get
@@ -34,21 +42,71 @@ public class GameDataInfo : ScriptableObject
         }
         set
         {
-            PlayerPrefs.GetInt(TAG_CURRENT_CHARACTER, value);
+            PlayerPrefs.SetInt(TAG_CURRENT_CHARACTER, value);
         }
 
     }
+    public CharacterInfo[] CharacterDatas
+    {
+        get
+        {
+            return players;
+        }
+    }
+    /// <summary>
+    /// the info of the current character
+    /// </summary>
+    public CharacterInfo GetCurrentCharacter
+    {
+        get
+        {
+            if (CurrentCharacter >= 0 && CurrentCharacter < players.Length)
+            {
+                return players[CurrentCharacter];
+            }
+            return null;
+        }
+    }
+    public FallingObjectsInfo[] GetAboveFallingObjects()
+    {
+        return aboveFallingObjects;
+    }
+    public FallingObjectsInfo[] GetLeftFallingObjects()
+    {
+        return leftFallingObjects;
+    }
+    public CharacterInfo CurrentCharacterInfo
+    {
+        get
+        {
 
+            return players[CurrentCharacter];
+
+        }
+    }
     /// <summary>
     /// returns the player name
     /// </summary>
     /// <param name="iOrder">The index of the player</param>
-    /// <returns></returns>
+    /// <returns>Character Name</returns>
     public string PlayerName(int iOrder)
     {
         if (iOrder >= 0 && iOrder < players.Length)
         {
             return players[iOrder].CharacterName;
+        }
+        return string.Empty;
+    }
+    /// <summary>
+    /// Character Bio 
+    /// </summary>
+    /// <param name="iOrder">The index of the character</param>
+    /// <returns>Character Bio</returns>
+    public string PlayerBio(int iOrder)
+    {
+        if (iOrder >= 0 && iOrder < players.Length)
+        {
+            return players[iOrder].CharacterBio;
         }
         return string.Empty;
     }

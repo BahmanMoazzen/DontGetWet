@@ -9,6 +9,7 @@ public class TitleScreenManager : MonoBehaviour
     [SerializeField] Animator characterAnimator;
     [SerializeField] GameDataInfo gameData;
     [SerializeField] TextMeshProUGUI playerNameText;
+    [SerializeField] TextMeshProUGUI playerBioText;
     public void NextCharacter()
     {
         currentCharacterIndex++;
@@ -36,6 +37,7 @@ public class TitleScreenManager : MonoBehaviour
     {
         characterAnimator.SetInteger(CHARACTER_INDEX_KEY, currentCharacterIndex);
         playerNameText.text = gameData.PlayerName(currentCharacterIndex);
+        playerBioText.text = gameData.PlayerBio(currentCharacterIndex);
     }
 
     public void StartGame()

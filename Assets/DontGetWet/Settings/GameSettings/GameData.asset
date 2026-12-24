@@ -20,3 +20,10 @@ MonoBehaviour:
   - {fileID: 7733852359112446177, guid: 4984cb895e5029540b14a2e92a002fde, type: 3}
   titleScreenBGs:
   - {fileID: 229128061796104343, guid: 7cb8cf54f9f56774b877221540f56320, type: 3}
+  aboveFallingObjects:
+  - {fileID: 11400000, guid: b2b346797fdc05642a302d74a9e60fec, type: 2}
+  - {fileID: 11400000, guid: 4e168db1c47a81940b5b84a482d6c503, type: 2}
+  - {fileID: 11400000, guid: 181fe5a3be6d8d649a9e9123318154ad, type: 2}
+  leftFallingObjects:
+  - {fileID: 11400000, guid: 1377ab01347dc2543a55a363b2699d29, type: 2}
+  - {fileID: 11400000, guid: 372f61490e68f454595ed4eb76ea4d72, type: 2}

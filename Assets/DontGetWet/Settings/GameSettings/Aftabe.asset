@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88e63863a3cc6ae4cb4f5c178ec49e92, type: 3}
+  m_Name: Aftabe
+  m_EditorClassIdentifier: Assembly-CSharp::FallingObjectsInfo
+  objectName: Watering Pot
+  objectSprite: {fileID: 21300000, guid: 56b5ef6b0a2f8be4a8d730afab15d959, type: 3}
+  objectBody: {fileID: 6110366388697667847, guid: 0f0fd3aac273c2f4888a7a4a6be485c2, type: 3}
+  objectSpeed: {x: 0, y: -5}
+  objectScore: 5
