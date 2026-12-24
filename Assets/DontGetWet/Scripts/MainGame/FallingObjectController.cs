@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ObjectMover : MonoBehaviour
+public class FallingObjectController : MonoBehaviour
 {
     FallingObjectsInfo objectData;
 
@@ -9,6 +9,11 @@ public class ObjectMover : MonoBehaviour
         objectData = data;
         speed = objectData.objectSpeed;
     }
+
+
+    /// <summary>
+    /// the speed of the falling object based on a Vector 2
+    /// </summary>
     [SerializeField] Vector2 speed;
 
 
@@ -20,7 +25,6 @@ public class ObjectMover : MonoBehaviour
             Debug.LogError("Object data is not set for " + gameObject.name);
             return;
         }
-
 
         transform.Translate(speed * Time.deltaTime);
     }
@@ -37,7 +41,15 @@ public class ObjectMover : MonoBehaviour
 
     void destroyObject()
     {
-        Destroy(gameObject);
+        //Destroy(gameObject);
+        gameObject.SetActive(false);
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("Trigger entered");
+
+        destroyObject();
     }
 
 }

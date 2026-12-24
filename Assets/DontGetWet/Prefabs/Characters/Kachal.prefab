@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3084634130507133149}
   - component: {fileID: 4143854399953776324}
   - component: {fileID: 4076766171221627527}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Kachal
   m_TagString: Untagged
   m_Icon: {fileID: 0}

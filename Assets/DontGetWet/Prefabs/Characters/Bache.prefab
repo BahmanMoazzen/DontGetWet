@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 6403140897918915579}
   - component: {fileID: 1977668141115400812}
   - component: {fileID: 4551531069416037275}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Bache
   m_TagString: Untagged
   m_Icon: {fileID: 0}

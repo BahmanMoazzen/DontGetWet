@@ -30,7 +30,7 @@ public class SpawnManager : MonoBehaviour
             int spawnIndex = Random.Range(0, spawnPositionIndice.Length);
             int itemIndex = Random.Range(0, spawnItems.Length);
             GameObject spawnedItem = Instantiate(spawnItems[itemIndex].objectBody, spawnPlaces[spawnPositionIndice[spawnIndex]].position, Quaternion.identity);
-            spawnedItem.GetComponent<ObjectMover>().SetObjectData(spawnItems[itemIndex]);
+            spawnedItem.GetComponent<FallingObjectController>().SetObjectData(spawnItems[itemIndex]);
             allObjects.Add(spawnedItem);
         }
     }

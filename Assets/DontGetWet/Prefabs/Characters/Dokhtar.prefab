@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 9090160214017393209}
   - component: {fileID: 5381749684040826857}
   - component: {fileID: 5054962373390583800}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Dokhtar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
