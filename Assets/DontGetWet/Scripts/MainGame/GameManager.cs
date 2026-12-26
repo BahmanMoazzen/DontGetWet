@@ -1,31 +1,32 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.TextCore.Text;
-using UnityEngine.VFX;
 
 public class GameManager : MonoBehaviour
 {
-    public static GameManager Instance { get; private set; }
+    //public static GameManager Instance { get; private set; }
 
     public GameDataInfo GameData;
 
-    CharacterController characterController;
     [SerializeField] SpawnManager aboveSpawnManager, leftSpawnManager;
 
 
     [SerializeField] UIManager UIManager;
     [SerializeField] CharacterSpawnManager characterSpawnManager;
 
+    int totalScore = 0;
+
     private void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(this.gameObject);
-        }
-        else
-        {
-            Instance = this;
-        }
+        //if (Instance != null && Instance != this)
+        //{
+        //    Destroy(this.gameObject);
+        //}
+        //else
+        //{
+        //    Instance = this;
+        //}
+
+        FallingObjectController.OnObjectClicked += updateScore;
 
         aboveSpawnManager.SetSpawnObjects(GameData.GetAboveFallingObjects());
         leftSpawnManager.SetSpawnObjects(GameData.GetLeftFallingObjects());
@@ -60,5 +61,11 @@ public class GameManager : MonoBehaviour
         characterSpawnManager.SetCharacterDatas(GameData.CharacterDatas);
 
 
+    }
+
+    void updateScore(int iScore)
+    {
+        totalScore += iScore;
+        UIManager.UpdateScore(totalScore);
     }
 }
